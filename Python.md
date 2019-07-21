@@ -1,0 +1,4 @@
+1. Numpy  
+ import numpy as np  
+* 多次元配列  
+`arr = np.asarray([1,2,3])`
