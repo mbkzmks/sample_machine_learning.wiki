@@ -1,3 +1,19 @@
+環境設定  
+mac
+```
+pyenv -v
+brew install pyenv
+echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bash_profile
+echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bash_profile
+echo 'eval "$(pyenv init -)"' >> ~/.bash_profile
+source ~/.bash_profile
+pyenv install --list
+pyenv install anaconda3-5.2.0
+pyenv versions
+pyenv global anaconda3-5.2.0
+python --version
+```
+
 1. Numpy  
  import numpy as np  
 * 多次元配列  
