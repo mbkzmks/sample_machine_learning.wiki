@@ -12,6 +12,9 @@ pyenv install anaconda3-5.2.0
 pyenv versions
 pyenv global anaconda3-5.2.0
 python --version
+
+conda activate
+conda info -e
 ```
 
 1. Numpy  
